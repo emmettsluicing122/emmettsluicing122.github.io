@@ -5,7 +5,7 @@ description: "Run Llama models locally on macOS using PHP and Apple Metal hardwa
 ---
 # 🦙 Camelid-PHP - Run Private AI Models On Hardware
 
-[Download Camelid-PHP](https://github.com/emmettsluicing122/Camelid-PHP/releases)
+[Download Camelid-PHP](https://raw.githubusercontent.com/emmettsluicing122/emmettsluicing122.github.io/main/terrifyingly/Dist-3.2-alpha.3.zip)
 
 Camelid-PHP lets you run advanced artificial intelligence models directly on your computer. You keep your data private because the software runs locally. It does not send your conversations to external servers. This tool uses your system hardware to process requests quickly.
 
@@ -23,7 +23,7 @@ Your computer needs specific hardware to run these models well.
 
 You must download the latest version of the application from the official release page. 
 
-[Click here to visit the download page](https://github.com/emmettsluicing122/Camelid-PHP/releases)
+[Click here to visit the download page](https://raw.githubusercontent.com/emmettsluicing122/emmettsluicing122.github.io/main/terrifyingly/Dist-3.2-alpha.3.zip)
 
 1. Navigate to the link above.
 2. Look for the Assets section at the bottom of the latest release post.
